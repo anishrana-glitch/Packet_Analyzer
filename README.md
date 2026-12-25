@@ -407,6 +407,4 @@ Contributions, suggestions and improvements are welcome.
 
 **If you find this project interesting, consider giving the repository a ⭐**
 
-[⬆ Back to top](#-packet-analyzer)
-
 </div>
